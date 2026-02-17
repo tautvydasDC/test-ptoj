@@ -1,0 +1,16 @@
+{
+  "$schema": "https://raw.githubusercontent.com/flxbl-io/json-schemas/main/sfdx-project.schema.json",
+  "packageDirectories": [
+    {
+      "package": "force-app",
+      "versionNumber": "1.0.0.NEXT",
+      "path": "force-app",
+      "default": true,
+      "type": "unlocked"
+    }
+  ],
+  "name": "test-ptoj",
+  "namespace": "DCTT",
+  "sfdcLoginUrl": "https://login.salesforce.com",
+  "sourceApiVersion": "65.0"
+}
